@@ -1,0 +1,39 @@
+@import 'tailwindcss';
+
+/* Our colors and fonts. Tailwind turns each one into classes:
+   --color-accent becomes bg-accent, text-accent, border-accent ... */
+@theme {
+  --color-ground: #fafaf8;
+  --color-side: #f5f4f0;
+  --color-line: #e6e4dd;
+  --color-ink: #161615;
+  --color-muted: #66645e;
+  --color-accent: #1d5c4b;
+  --color-tint: #e6efeb;
+  --color-danger: #b3392f;
+  --color-ok: #2e7d5b;
+  --color-warn: #c98a1b;
+  --font-sans: var(--font-geist), system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+}
+
+body {
+  background: var(--color-ground);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button:not(:disabled) {
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
